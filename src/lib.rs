@@ -24,7 +24,7 @@ async fn axum_htmlify(headers: HeaderMap, mut request: Request, next: Next) -> R
 }
 
 #[derive(Clone)]
-struct NoCats;
+pub struct NoCats;
 
 async fn axum_catify(
     extension: Result<Extension<AcceptHtml>, ExtensionRejection>,
