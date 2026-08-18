@@ -73,8 +73,7 @@ img {
                 }
             }
         };
-        let status = response.status();
-        (status, headers, html).into_response()
+        (code, headers, html).into_response()
     } else {
         response
     }
